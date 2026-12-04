@@ -1,0 +1,15 @@
+{
+  "name": "media-buyer-kit",
+  "description": "Meta Ads skills for Claude Code: audits, diagnosis, structure, hooks and client reports from your Ads Manager export.",
+  "owner": {
+    "name": "media-buyer-kit"
+  },
+  "plugins": [
+    {
+      "name": "media-buyer",
+      "source": "./plugins/media-buyer",
+      "description": "Audit, diagnose and report on Meta Ads accounts from a CSV export. Works without any API or MCP.",
+      "category": "marketing"
+    }
+  ]
+}

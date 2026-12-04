@@ -1,0 +1,19 @@
+Reporting starts,Reporting ends,Campaign name,Ad set name,Ad name,Delivery,Amount spent (USD),Impressions,Reach,Frequency,Link clicks,CTR (link click-through rate),"CPM (cost per 1,000 impressions) (USD)",Results,Result indicator,Cost per results,Purchases conversion value
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,LAL1-PURCH_ADVPLACE_PURCH,VID_QUESTION_PAIN_V1,active,268.66,19468,14006,1.39,315,1.62,13.80,16,actions:offsite_conversion.fb_pixel_purchase,16.79,992.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,LAL1-PURCH_ADVPLACE_PURCH,VID_STAT_PROOF_V2,active,230.57,15792,12055,1.31,223,1.41,14.60,10,actions:offsite_conversion.fb_pixel_purchase,23.06,620.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,LAL1-PURCH_ADVPLACE_PURCH,IMG_BEFOREAFTER_RESULT_V1,active,126.20,9783,6610,1.48,51,0.52,12.90,2,actions:offsite_conversion.fb_pixel_purchase,63.10,124.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,LAL1-PURCH_ADVPLACE_PURCH,UGC_STORY_ROUTINE_V3,active,75.85,5790,4707,1.23,78,1.35,13.10,3,actions:offsite_conversion.fb_pixel_purchase,25.28,186.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,BROAD_ADVPLACE_PURCH,VID_QUESTION_PAIN_V2,active,345.98,29571,25714,1.15,438,1.48,11.70,24,actions:offsite_conversion.fb_pixel_purchase,14.42,1488.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,BROAD_ADVPLACE_PURCH,UGC_UNBOXING_GIFT_V1,active,190.58,15621,14599,1.07,361,2.31,12.20,2,actions:offsite_conversion.fb_pixel_purchase,95.29,124.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,BROAD_ADVPLACE_PURCH,CAR_LISTICLE_INGREDIENTS_V1,active,116.01,8657,7528,1.15,103,1.19,13.40,4,actions:offsite_conversion.fb_pixel_purchase,29.00,248.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,BROAD_ADVPLACE_PURCH,IMG_OFFER_DISCOUNT_V2,active,82.90,6477,6053,1.07,68,1.05,12.80,2,actions:offsite_conversion.fb_pixel_purchase,41.45,124.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,BROAD_ADVPLACE_PURCH,VID_DEMO_TEXTURE_V1,active,15.05,1158,1287,0.90,13,1.12,13.00,0,actions:offsite_conversion.fb_pixel_purchase,,0.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,INT-YOGA_FEED_PURCH,IMG_LIFESTYLE_CALM_V1,active,101.74,3449,2005,1.72,33,0.96,29.50,1,actions:offsite_conversion.fb_pixel_purchase,101.74,62.00
+2026-11-16,2026-11-22,SALES_TOF_US_CBO_2612,INT-YOGA_FEED_PURCH,VID_QUESTION_PAIN_V1,active,55.73,1786,1089,1.64,18,1.01,31.20,0,actions:offsite_conversion.fb_pixel_purchase,,0.00
+2026-11-16,2026-11-22,SALES_RET_US_ABO_2612,RET30-ATC_ADVPLACE_PURCH,IMG_OFFER_DISCOUNT_V1,active,122.29,5714,1516,3.77,111,1.94,21.40,10,actions:offsite_conversion.fb_pixel_purchase,12.23,620.00
+2026-11-16,2026-11-22,SALES_RET_US_ABO_2612,RET30-ATC_ADVPLACE_PURCH,VID_TESTIMONIAL_PROOF_V2,active,83.94,4036,1589,2.54,85,2.11,20.80,8,actions:offsite_conversion.fb_pixel_purchase,10.49,496.00
+2026-11-16,2026-11-22,SALES_RET_US_ABO_2612,RET30-ATC_ADVPLACE_PURCH,CAR_BESTSELLERS_SOCIAL_V1,active,52.72,2386,1003,2.38,41,1.72,22.10,3,actions:offsite_conversion.fb_pixel_purchase,17.57,186.00
+2026-11-16,2026-11-22,SALES_RET_US_ABO_2612,RET7-VISIT_STORIES_PURCH,VID_FAQ_OBJECTION_V1,active,50.65,2067,662,3.12,25,1.21,24.50,2,actions:offsite_conversion.fb_pixel_purchase,25.32,124.00
+2026-11-16,2026-11-22,Summer promo - copy,New Ad Set,Ad 1 - copy,active,113.26,7451,4139,1.80,63,0.85,15.20,1,actions:offsite_conversion.fb_pixel_purchase,113.26,62.00
+2026-11-16,2026-11-22,Summer promo - copy,New Ad Set,Ad 2,inactive,65.70,4106,2084,1.97,29,0.71,16.00,0,actions:offsite_conversion.fb_pixel_purchase,,0.00
+2026-11-16,2026-11-22,Summer promo - copy,New Ad Set,Ad 3 final FINAL,active,44.81,934,599,1.56,8,0.86,47.98,0,actions:offsite_conversion.fb_pixel_purchase,,0.00

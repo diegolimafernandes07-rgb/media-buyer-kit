@@ -1,0 +1,13 @@
+{
+  "name": "media-buyer",
+  "displayName": "Media Buyer Kit",
+  "version": "1.0.0",
+  "description": "Meta Ads skills for media buyers: account audit from an Ads Manager CSV (no API), kill/scale/fix diagnosis with explicit rules, campaign structure (ABO/CBO/Advantage+), hook matrix, weekly client report and naming convention.",
+  "author": {
+    "name": "media-buyer-kit contributors"
+  },
+  "homepage": "https://github.com/diegolimafernandes07-rgb/media-buyer-kit",
+  "repository": "https://github.com/diegolimafernandes07-rgb/media-buyer-kit",
+  "license": "MIT",
+  "keywords": ["meta-ads", "facebook-ads", "instagram-ads", "ppc", "media-buying", "marketing", "advantage-plus", "audit"]
+}
